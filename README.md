@@ -1,5 +1,4 @@
-# CS408-CanvasFun
-## Canvas CLI Tool
+# Canvas CLI Tool
 
 A simple Python command-line tool that allows students to interact with their Canvas account and retrieve class and assignment information.
 
